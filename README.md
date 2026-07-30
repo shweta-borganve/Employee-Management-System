@@ -157,4 +157,4 @@ By building this project, I learned:
 
 ## 📄 License
 
-This project is created for educational and learning purposes.
+This project is created for educational and learning purposes.  
